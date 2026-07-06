@@ -1,0 +1,170 @@
+/* frontend/src/App.css */
+body {
+  background-color: #f8f9fa;
+  color: #212529;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 24px;
+  color: #111;
+}
+
+.new-habit-card {
+  background: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.new-habit-form {
+  display: flex;
+  gap: 12px;
+}
+
+.new-habit-form input {
+  flex: 1;
+  padding: 10px 14px;
+  font-size: 1rem;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  outline: none;
+}
+
+.new-habit-form input:focus {
+  border-color: #4dabf7;
+}
+
+.new-habit-form button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #228be6;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.new-habit-form button:hover {
+  background-color: #1c7ed6;
+}
+
+.status-msg {
+  text-align: center;
+  color: #6c757d;
+  font-size: 1.1rem;
+  margin-top: 40px;
+}
+
+.habit-card {
+  background: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 16px;
+  position: relative;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.habit-card h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.3rem;
+  color: #212529;
+  padding-right: 90px;
+}
+
+.streak-text {
+  font-size: 1rem;
+  color: #6c757d;
+  margin: 0 0 16px 0;
+}
+
+.streak-text.active-streak {
+  font-size: 1.1rem;
+  color: #e8590c;
+  font-weight: 600;
+}
+
+.card-actions {
+  margin-bottom: 16px;
+}
+
+.checkin-btn {
+  padding: 8px 16px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #fff;
+  background-color: #12b886;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.checkin-btn:hover {
+  background-color: #0ca678;
+}
+
+.checkin-btn.checked:disabled {
+  background-color: #ebfbee;
+  color: #2b8a3e;
+  border: 1px solid #c3fae8;
+  cursor: default;
+  opacity: 0.9;
+}
+
+.history-grid {
+  display: flex;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.history-box {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.history-box.done {
+  background-color: #12b886;
+  color: #ffffff;
+}
+
+.history-box.not-done {
+  background-color: #e9ecef;
+  color: #868e96;
+}
+
+.delete-btn {
+  position: absolute;
+  bottom: 18px;
+  right: 18px;
+  background: none;
+  border: none;
+  color: #adb5bd;
+  font-size: 0.85rem;
+  cursor: pointer;
+  padding: 0;
+}
+
+.delete-btn:hover {
+  color: #fa5252;
+  text-decoration: underline;
+}
